@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-
+import {ChangeDetectionStrategy, ChangeDetectorRef, Component, inject, signal} from '@angular/core';
+import {HttpClient} from '@angular/common/http';
+import {CommonModule} from '@angular/common';
+import {Router, RouterOutlet} from '@angular/router';
+// import {provideHttpClient, HttpClient} from '@angular/common/http';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [CommonModule, RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
-  protected readonly title = signal('Angular_app');
+
 }

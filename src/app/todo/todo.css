@@ -1,0 +1,42 @@
+table{
+  margin: 0 auto;
+  align-content: center;
+  width: 50%;
+}
+th,td{
+  text-align: center;
+}
+
+.button_container{
+  text-align: center;
+  padding: 20px 50px;
+}
+button{
+  font-size: 20px;
+}
+.btn1 {
+  padding: 10px 40px;
+  font-size: 20px;
+  margin-right: 20px;
+}
+
+.btn3 {
+  padding: 10px 40px;
+  font-size: 20px;
+  margin-right: 20px;
+}
+.btn2 {
+  padding: 10px 40px;
+  font-size: 20px;
+  margin-right: 20px;
+}
+input{
+  padding: 10px 40px;
+  margin-top: 15px;
+}
+.btn4{
+  color: brown;
+  margin-top: 15px;
+  padding: 10px 40px;
+  font-size: 20px;
+}

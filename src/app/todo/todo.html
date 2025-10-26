@@ -1,0 +1,44 @@
+<Table border="3">
+  <thead>
+  <tr>
+    <th>Sno</th>
+    <th>Task</th>
+    <th>Status</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>1</td>
+    <td>Task 1</td>
+    <td>Completed</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Task 2</td>
+    <td>Progress</td>
+  </tr>
+    @for(item of items; track item.sno){
+      <tr>
+        <td>{{item.sno}}</td>
+        <td>{{item.task}}</td>
+        <td>{{item.status}}</td>
+        <!--<td>{{item.audits[0]?.sno}}</td>-->
+      </tr>
+    }
+  </tbody>
+</Table>
+<div class="button_container">
+  <button (click)="showData()" class="btn3" [disabled]="isdisabled">show</button>
+  <button (click)="addData()" class="btn1" [disabled]="isdisabled">Add</button>
+  <button (click)="deletesno()" class="btn2" [disabled]="isdisabled">Delete</button><br>
+  @if(showsno){
+    <input type="number" placeholder="Enter Sno to delete" #Sno><br>
+    <button (click)="deleteData(Sno.value)" class="btn4">Drop the task</button>
+  }
+  @if(loading){
+    <p >Loading....</p>
+  }
+  @if(error){
+    <p >{{error}}</p>
+  }
+</div>
